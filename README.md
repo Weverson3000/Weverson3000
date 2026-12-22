@@ -10,6 +10,7 @@ Computer Engineering graduate (PUC Minas) based in Omaha, Nebraska, with 4+ year
 - Based in Omaha, NE - open to IT Support / Data Center Technician roles
 
 ## Featured projects
+- **Final course project (TCC, PUC Minas)** - [fraud-detection-platform](https://github.com/tcc-fraud-detection-platform/fraud-detection-platform): unified AI platform for fraud detection in text (fake news), audio and images - team capstone, co-author
 - personal-website-github-api - Personal website integrated with the GitHub API (HTML/CSS/JS)
 - mega-sena-number-generator - Python lottery number generator
 - web-agency-site - Agency website in HTML/CSS/JS
